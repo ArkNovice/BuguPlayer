@@ -62,7 +62,7 @@ if [ -z "$BUGU_KS_PASS" ]; then
 fi
 if [ ! -f $KS ]; then
   keytool -genkeypair -keystore $KS -alias buguplayer \
-    -keyalg RSA -keysize 2048 -validity 10000 \
+    -keyalg RSA -keysize 4096 -validity 10000 \
     -storepass "$BUGU_KS_PASS" -keypass "$BUGU_KS_PASS" \
     -dname "CN=BuguPlayer, O=Bugu, C=CN" >/dev/null 2>&1
 fi
