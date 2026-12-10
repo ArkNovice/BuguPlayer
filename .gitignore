@@ -1,0 +1,12 @@
+# 构建产物
+out/
+
+# SDK 文件（体积太大，用 setup-tools.sh 拉）
+tools/
+
+# 签名密钥库（绝不能进仓库或分发包）
+signing/
+
+# 临时文件
+*.tmp
+*.log

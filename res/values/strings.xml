@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">布谷演奏器</string>
+    <string name="acc_desc">用于在《星布谷地》竖笛界面按谱自动点击 7 个音键。只发送点击手势，不读取屏幕内容。</string>
+</resources>

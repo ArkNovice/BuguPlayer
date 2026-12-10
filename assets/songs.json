@@ -1,0 +1,225 @@
+[
+ {
+  "id": "35fciqfn",
+  "title": "蝴蝶",
+  "bpm": 100,
+  "sheet": "J D D - | F S S - |\nA S D F | J J J - |\nJ D D D | F S S S |\nA D J J | D D D - |\nS S S S | S D F - |\nD D D D | D F J - |\nJ D D D | F S S S |\nA D J J | A - - - |",
+  "subtitle": "ちょうちょう · 德国民谣",
+  "author": "布谷琴谱",
+  "tags": [
+   "童谣"
+  ],
+  "difficulty": 2
+ },
+ {
+  "id": "f22cu8sd",
+  "title": "残酷天使的行动纲领",
+  "bpm": 128,
+  "sheet": "A A | S [AS] [SS] [JF] |\n[DS] D D J | K [SA] [JJ] [DJ] |\nJ K A A | S [AS] [SS] [JF] |\n[DS] D D J | K [SA] [JJ] [DJ] |\nJ K - - |",
+  "subtitle": "残酷な天使のテーゼ · 《新世纪福音战士》· 作曲 佐藤英敏",
+  "author": "布谷琴谱",
+  "tags": [
+   "动漫",
+   "改编版"
+  ],
+  "difficulty": 3
+ },
+ {
+  "id": "d4ng0fam",
+  "title": "团子大家族",
+  "bpm": 120,
+  "sheet": "[SA] F F J | J K F A |\n[SA] F F J | J K F - |\n[SA] F F J | J K F A |\n[SA] F F J | F - - - |",
+  "subtitle": "だんご大家族 · 《CLANNAD》· 作曲 麻枝准",
+  "author": "布谷琴谱",
+  "tags": [
+   "动漫",
+   "治愈"
+  ],
+  "difficulty": 2
+ },
+ {
+  "id": "cayy6cr9",
+  "title": "黄昏田埂",
+  "bpm": 72,
+  "sheet": "K K L - | K F D - |\nD F K L | K - - - |\nL K F D | F D A - |\nA D F D | D - - - |\nK L K F | D F K - |\nL K F K | D - - - |\nA D F K | L - K - |\nF D A [DF] | D - - - |",
+  "subtitle": "原创 · 日式都节音阶",
+  "author": "布谷琴谱",
+  "tags": [
+   "原创",
+   "和风",
+   "抒情"
+  ],
+  "difficulty": 2
+ },
+ {
+  "id": "ft8m2n5k",
+  "title": "妖精的尾巴",
+  "bpm": 120,
+  "sheet": "S - K - | K - - [JA] | F - D - | S - D - |\nS - K - | L - K [JF] | J - F D | S - D - |\nS [-D] F [DS] | A L K [JF] | J [-K] J [FD] | S - D - |\nS [-D] F [DS] | A L K [JF] | J [-K] J [FD] | S [-D] S - |",
+  "subtitle": "FAIRY TAIL メインテーマ · 作曲 高梨康治",
+  "author": "布谷琴谱",
+  "tags": [
+   "动漫",
+   "燃曲"
+  ],
+  "difficulty": 2
+ },
+ {
+  "id": "ymwhsna7",
+  "title": "青蛙之歌",
+  "bpm": 100,
+  "sheet": "A S D F | D S A - |\nD F J K | J F D - |\nA - A - | A - A - |\n[AA] [SS] [DD] [FF] | D S A - |",
+  "subtitle": "かえるのうた · 德国民谣",
+  "author": "布谷琴谱",
+  "tags": [
+   "童谣",
+   "入门"
+  ],
+  "difficulty": 1
+ },
+ {
+  "id": "7k9m2x4p",
+  "title": "原神主题曲",
+  "bpm": 82,
+  "sheet": "0 0 A | F - [JK] | L - [KJ] | K - [JF] |\nJ S - | F - [FJ] | D S [SA] | S K - |\n0 0 A | F - [JK] | L - [KJ] | K J [JF] |\nJ S - | F - [FJ] | D S [SA] | S - - |",
+  "subtitle": "Genshin Impact Main Theme · 陈致逸 / HOYO-MiX",
+  "author": "界",
+  "tags": [
+   "原神",
+   "游戏",
+   "主题曲"
+  ],
+  "difficulty": 2
+ },
+ {
+  "id": "gr3n7y2m",
+  "title": "红莲的弓矢",
+  "bpm": 180,
+  "sheet": "[SS] [FD] [-A] [-S] | [-S] [FD] [-A] - | S [FD] [-S] [-S] | - A - A |\nS [FD] [-A] [-S] | [-S] [FD] [-A] - | [SS] [FD] [-F] [JA] | [-K] - J - |\n[SS] [FD] [-A] [-S] | [-S] [FD] [-A] - | [SS] [FD] [-S] [-S] | - A - A |\n[SS] [FD] [-A] [-S] | [-S] [FD] [-A] [-A] | S [FD] [-S] [AS] | K [FJ] [-D] S |",
+  "subtitle": "紅蓮の弓矢 · 《进击的巨人》· Linked Horizon",
+  "author": "布谷琴谱",
+  "tags": [
+   "动漫",
+   "燃曲",
+   "改编版"
+  ],
+  "difficulty": 3
+ },
+ {
+  "id": "jb5r2t8v",
+  "title": "铃儿响叮当",
+  "bpm": 120,
+  "sheet": "D D D - | D D D - | D J A [-S] | D - - - |\nF F F [-F] | F D D [DD] | D S S D | S - J - |\nD D D - | D D D - | D J A [-S] | D - - - |\nF F F [-F] | F D D [DD] | J J F S | A - - - |",
+  "subtitle": "Jingle Bells · 美国民谣",
+  "author": "布谷琴谱",
+  "tags": [
+   "民谣",
+   "入门"
+  ],
+  "difficulty": 1
+ },
+ {
+  "id": "kd6q8p3w",
+  "title": "康定情歌",
+  "bpm": 100,
+  "sheet": "[AS] F [FS] A | S - - - | [AS] [FJ] [FS] A | A - - - |\n[AS] [FJ] [KJ] [FJ] | F - - - | [KJ] [FS] [FS] A | A - - - |\nK - J - | K J F - | [JF] [SA] [SA] F | A - - - |",
+  "subtitle": "中国四川民谣 · 五声音阶",
+  "author": "布谷琴谱",
+  "tags": [
+   "民谣",
+   "国风"
+  ],
+  "difficulty": 2
+ },
+ {
+  "id": "34pufv2h",
+  "title": "玛丽的小羊",
+  "bpm": 100,
+  "sheet": "D S A S | D D D - |\nS S S - | D J J - |\nD S A S | D D D D |\nS S D S | A - - - |",
+  "subtitle": "メリーさんのひつじ · 美国童谣",
+  "author": "布谷琴谱",
+  "tags": [
+   "童谣",
+   "入门"
+  ],
+  "difficulty": 1
+ },
+ {
+  "id": "0d3j9y4b",
+  "title": "欢乐颂",
+  "bpm": 108,
+  "sheet": "D D F J | J F D S | A A S D | D [-S] S - |\nD D F J | J F D S | A A S D | S [-A] A - |",
+  "subtitle": "Ode to Joy · 贝多芬",
+  "author": "布谷琴谱",
+  "tags": [
+   "古典",
+   "入门"
+  ],
+  "difficulty": 1
+ },
+ {
+  "id": "0h4s7n2c",
+  "title": "噢！苏珊娜",
+  "bpm": 116,
+  "sheet": "0 0 0 [AS] | D J J [-K] | J D A [-S] | D D S A |\nS - 0 [AS] | D J J [-K] | J D A [-S] | D D S S |\nA - - - | F - F - | K K - K | J J D A |\nS - 0 [AS] | D J J [-K] | J D A [-S] | D D S S |\nA - - - |",
+  "subtitle": "Oh! Susanna · 美国民谣",
+  "author": "布谷琴谱",
+  "tags": [
+   "民谣",
+   "欢快"
+  ],
+  "difficulty": 2
+ },
+ {
+  "id": "2vnohr29",
+  "title": "only my railgun",
+  "bpm": 142,
+  "sheet": "[AS] [SA] [AS] [SA] | [AS] [SS] [SD] [FJ] |\nD A K J | J [JK] [-F] [DA] |\n[AS] [SA] [AS] [SA] | [AS] [SS] [SD] [FJ] |\nS 0 [SD] [FJ] | D [AK] [-F] [DA] |\n[AS] [SA] [AS] [SA] | [AS] [SS] [SD] [FJ] |\nD A K J | J [JK] [-F] [DA] |\n[AS] [SA] [AS] [SA] | [AS] [SS] [SD] [FJ] |\nS 0 [SD] [FJ] | D A K A |",
+  "subtitle": "《某科学的超电磁炮》· 作曲 八木沼悟志",
+  "author": "布谷琴谱",
+  "tags": [
+   "动漫",
+   "改编版"
+  ],
+  "difficulty": 3
+ },
+ {
+  "id": "sp4rk1e9",
+  "title": "Sparkle",
+  "bpm": 180,
+  "sheet": "[JJ] [JJ] [-J] J | [FD] [-S] A [AA] | [-S] D [SS] - | J [JJ] [-J] J |\n[FD] - D - | [SA] S - - | A [SD] [-F] - | [DA] [-A] - [DA] |\n[-S] - - - | A [SD] [-F] - | [DF] [-J] - [FD] | [-S] S [DS] [-A] |",
+  "subtitle": "スパークル · 《你的名字。》· RADWIMPS",
+  "author": "布谷琴谱",
+  "tags": [
+   "动漫",
+   "治愈"
+  ],
+  "difficulty": 2
+ },
+ {
+  "id": "d94l7zjg",
+  "title": "夏祭之夜",
+  "bpm": 92,
+  "sheet": "J K J D | S D J - |\nK J D S | A S D - |\nJ [JK] J D | S [SD] S A |\nS D S [AS] | A - - - |\nD J K - | K J D - |\nS D J K | J - - - |\nJ [JK] J D | S [SD] S A |\nS D J S | A - - - |",
+  "subtitle": "原创 · 日式五声音阶",
+  "author": "布谷琴谱",
+  "tags": [
+   "原创",
+   "和风"
+  ],
+  "difficulty": 2
+ },
+ {
+  "id": "plgvcyls",
+  "title": "小星星",
+  "bpm": 90,
+  "sheet": "A A J J | K K J - |\nF F D D | S S A - |\nJ J F F | D D S - |\nJ J F F | D D S - |\nA A J J | K K J - |\nF F D D | S S A - |",
+  "subtitle": "きらきら星 · 法国民谣",
+  "author": "布谷琴谱",
+  "tags": [
+   "童谣",
+   "入门"
+  ],
+  "difficulty": 1
+ }
+]
